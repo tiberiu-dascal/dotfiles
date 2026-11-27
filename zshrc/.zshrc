@@ -131,3 +131,6 @@ fi
 eval "$(zoxide init --cmd cd zsh)"
 
 export PATH="$HOME/.local/bin:$PATH"
+
+# opencode
+export PATH=/home/tdascal/.opencode/bin:$PATH
